@@ -30,8 +30,8 @@ It’s designed to be simple to set up, easy to extend, and powerful enough to p
 We welcome contributions from developers of all levels.
 
 - See our [Contributing Guide](https://github.com/Retailogists/gcp-ops-bot/blob/main/CONTRIBUTING.md)
-- Open an [Issue](https://github.com/your-repo/issues)
-- Start with [Good First Issues](https://github.com/your-repo/labels/good%20first%20issue)
+- Open an [Issue](https://github.com/Retailogists/gcp-ops-bot/issues)
+- Start with [Good First Issues](https://github.com/Retailogists/gcp-ops-bot/labels/good%20first%20issue)
 
 ---
 
