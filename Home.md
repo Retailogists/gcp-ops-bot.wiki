@@ -22,8 +22,6 @@ It’s designed to be simple to set up, easy to extend, and powerful enough to p
 
 1. **[Install and Set Up](./Installation-&-Setup)** — Step-by-step guide to get running locally.
 2. **[Usage Guide](./Usage-Guide)** — How to run the bot, with command examples and tips.
-3. **[Feature Breakdown](./Features-Explained)** — In-depth explanations of each core feature.
-4. **[Authentication Guide](./Authentication-&-Permissions)** — How to authenticate securely via ADC or service accounts.
 
 ---
 
@@ -31,7 +29,7 @@ It’s designed to be simple to set up, easy to extend, and powerful enough to p
 
 We welcome contributions from developers of all levels.
 
-- See our [Contributing Guide](./Contributing)
+- See our [Contributing Guide](https://github.com/Retailogists/gcp-ops-bot/blob/main/CONTRIBUTING.md)
 - Open an [Issue](https://github.com/your-repo/issues)
 - Start with [Good First Issues](https://github.com/your-repo/labels/good%20first%20issue)
 
