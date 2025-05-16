@@ -8,11 +8,11 @@ It’s designed to be simple to set up, easy to extend, and powerful enough to p
 
 ## 🚀 What Can This Bot Do?
 
-- 🔐 **List Custom Service Accounts** — Find non-default service accounts in your GCP projects.
-- 💻 **Inspect Virtual Machines** — Get detailed VM information across zones.
-- 📊 **Fetch Monitoring Metrics** — View recent CPU, memory, and other metrics using Cloud Monitoring.
-- 📜 **Retrieve Logs** — Pull logs from GCP's Cloud Logging for debugging and tracking.
-- 🧠 **[Optional] GenAI Insights** — Use Google GenAI to help interpret logs and metrics.
+- **List Custom Service Accounts** — Find non-default service accounts in your GCP projects.
+- **Inspect Virtual Machines** — Get detailed VM information across zones.
+- **Fetch Monitoring Metrics** — View recent CPU, memory, and other metrics using Cloud Monitoring.
+- **Retrieve Logs** — Pull logs from GCP's Cloud Logging for debugging and tracking.
+- **[Optional] GenAI Insights** — Use Google GenAI to help interpret logs and metrics.
 
 > Looking to understand what’s running, what’s breaking, or what could be optimized in your GCP setup? `gcp-ops-bot` helps you do that—fast.
 
