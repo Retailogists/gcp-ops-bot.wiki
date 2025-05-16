@@ -37,7 +37,7 @@ We welcome contributions from developers of all levels.
 
 ## 📄 License
 
-MIT License. See [LICENSE](https://github.com/your-repo/blob/main/LICENSE).
+MIT License. See [LICENSE](https://github.com/Retailogists/gcp-ops-bot/blob/main/LICENSE.txt).
 
 ---
 
