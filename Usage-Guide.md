@@ -136,6 +136,6 @@ quit
 
 ---
 
-If you'd like to contribute your own examples, please check the [Contributing Guide](./Contributing) and submit a PR!
+If you'd like to contribute your own examples, please check the [Contributing Guide](https://github.com/Retailogists/gcp-ops-bot/blob/main/CONTRIBUTING.md) and submit a PR!
 
 Need help? [Open an issue](https://github.com/Retailogists/gcp-ops-bot/issues) — we’re happy to help.
