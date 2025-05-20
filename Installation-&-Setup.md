@@ -105,7 +105,7 @@ export GOOGLE_APPLICATION_CREDENTIALS="/path/to/your/key.json"
 set GOOGLE_APPLICATION_CREDENTIALS=C:\path\to\your\key.json
 ```
 
-> Ensure the service account has the required IAM roles. See [Authentication & Permissions](./Authentication-&-Permissions) for details.
+
 
 ---
 
