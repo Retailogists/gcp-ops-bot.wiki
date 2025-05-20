@@ -69,8 +69,8 @@ Then edit `.env`:
 GENAI_API_KEY=your_genai_api_key  # Optional if not using GenAI features
 GCP_PROJECT_NUMBER=123456789012
 GCP_PROJECT_ID=your-project-id
-GCP_REGION=us-central1
-GCP_ZONE=us-central1-a
+GCP_REGION=your_region_here
+GCP_ZONE=your_zone_here
 ```
 
 > 💡 If you're not using GenAI, you can leave the `GENAI_API_KEY` empty.
