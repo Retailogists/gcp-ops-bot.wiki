@@ -154,8 +154,7 @@ List VMs in us-central1-a
 ## 🔗 Next Steps
 
 - [Usage Guide](./Usage-Guide): Learn how to use the bot with real prompts and examples.
-- [Authentication & Permissions](./Authentication-&-Permissions): Make sure your credentials and roles are correct.
-- [Contributing](./Contributing): Want to improve this project? Here's how to get started.
+- [Contributing](https://github.com/Retailogists/gcp-ops-bot/blob/main/CONTRIBUTING.md): Want to improve this project? Here's how to get started.
 
 ---
 
